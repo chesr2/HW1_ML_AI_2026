@@ -31,4 +31,8 @@
 
 ## Ссылка на Streamlit
 
-Добавлю после публикации.
+https://hw1mlai2026-adaurdsu8bm9huuiduydff.streamlit.app/
+
+## Ссылка на репозиторий
+
+https://github.com/chesr2/HW1_ML_AI_2026
